@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unfollow Radar</title>
+  <meta name="description" content="See who doesn't follow you back on GitHub, who unfollowed you, and clean up your following list. 100% in your browser.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%232f81f7' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%232f81f7' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='2.5' fill='%232f81f7'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1><span class="logo" aria-hidden="true"></span>Unfollow Radar</h1>
+      <p class="tagline">Who doesn't follow you back on GitHub, who unfollowed you, and a safe way to clean up. Everything runs in your browser.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <form id="lookup" class="card" autocomplete="off">
+      <div class="field">
+        <label for="username">GitHub username</label>
+        <input id="username" name="username" required placeholder="octocat" spellcheck="false" autocapitalize="off">
+      </div>
+      <div class="field">
+        <label for="token">Token <span class="muted">(optional, needed to unfollow)</span></label>
+        <input id="token" name="token" type="password" placeholder="github_pat_…" spellcheck="false">
+      </div>
+      <button type="submit" id="analyze" class="primary">Analyze</button>
+      <details class="help">
+        <summary>How do I get a token? Is it safe?</summary>
+        <ol>
+          <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → Fine-grained tokens → Generate new token</a>.</li>
+          <li>Under <b>Account permissions</b>, set <b>Followers</b> to <b>Read and write</b>. Nothing else is needed: no repository access.</li>
+          <li>Pick a short expiration (7 days is plenty), generate, and paste it here.</li>
+        </ol>
+        <p>The token is only sent to <code>api.github.com</code>. It's kept in this tab's session storage and is gone when you close the tab. There is no server behind this page — check the source.</p>
+      </details>
+    </form>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+
+    <section id="results" hidden>
+      <div class="stats" id="stats"></div>
+
+      <nav class="tabs" role="tablist">
+        <button role="tab" data-tab="notBack" aria-selected="true">Not following back <span class="count" id="c-notBack"></span></button>
+        <button role="tab" data-tab="unfollowed" aria-selected="false">Unfollowed you <span class="count" id="c-unfollowed"></span></button>
+        <button role="tab" data-tab="fans" aria-selected="false">Fans <span class="count" id="c-fans"></span></button>
+      </nav>
+
+      <p class="tab-hint" id="tabHint"></p>
+
+      <div class="toolbar" id="toolbar">
+        <label class="check"><input type="checkbox" id="selectAll"> Select all</label>
+        <input type="search" id="filter" placeholder="Filter…" aria-label="Filter users">
+        <button type="button" id="unfollowBtn" class="danger" disabled>Unfollow selected</button>
+      </div>
+
+      <ul class="list" id="list"></ul>
+      <p class="empty" id="empty" hidden></p>
+    </section>
+  </main>
+
+  <dialog id="confirm">
+    <form method="dialog">
+      <h2>Unfollow <span id="confirmCount"></span>?</h2>
+      <p>Requests are sent one by one, about every 1.5 seconds, so GitHub doesn't flag your account. You can stop at any time. Unfollowing can be undone by following again.</p>
+      <div class="dialog-actions">
+        <button value="cancel">Cancel</button>
+        <button value="ok" class="danger">Unfollow</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="progress" class="progress" hidden>
+    <span id="progressText"></span>
+    <button type="button" id="stopBtn">Stop</button>
+  </div>
+
+  <footer class="wrap foot">
+    <p>Open source · No tracking · No server. Want a daily history of who unfollows you? <a href="https://github.com/Hery0019/unfollow-radar#daily-history-optional" target="_blank" rel="noopener">Use the repo as a template</a>.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
