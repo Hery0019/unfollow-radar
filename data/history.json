@@ -1,6 +1,6 @@
 {
   "user": "Hery0019",
-  "updatedAt": "2026-12-04T06:42:57.475Z",
+  "updatedAt": "2026-12-05T15:37:48.994Z",
   "followers": [
     "adityalenova",
     "AhmadJeddi",
@@ -41,7 +41,6 @@
     "mhhridoy7907",
     "MiladJoodi",
     "mjhesari",
-    "mohamedelmougy",
     "Mst-Farzana",
     "mwakidenis",
     "Nariman-Fallahi",
@@ -143,5 +142,11 @@
     "yunisuthn",
     "ZenyaDAR"
   ],
-  "events": []
+  "events": [
+    {
+      "at": "2026-12-05T15:37:48.994Z",
+      "type": "unfollowed",
+      "login": "mohamedelmougy"
+    }
+  ]
 }
