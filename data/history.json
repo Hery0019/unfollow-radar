@@ -1,6 +1,6 @@
 {
   "user": "Hery0019",
-  "updatedAt": "2026-12-06T15:40:27.537Z",
+  "updatedAt": "2026-12-08T18:25:45.302Z",
   "followers": [
     "adityalenova",
     "AhmadJeddi",
@@ -8,8 +8,8 @@
     "Alintsoa",
     "amwhoi",
     "Andriamiandry",
+    "Aneesh495",
     "Armin-parsa",
-    "aza-ali",
     "bahattinyunus",
     "chiissuu",
     "coffetobug",
@@ -58,8 +58,10 @@
     "standardgalactic",
     "Suleimankaita",
     "sungeer",
+    "tester4school",
     "tomellis712",
     "ToubaDerakhshande",
+    "viames",
     "webxos",
     "xcontcom",
     "xynorash",
@@ -147,6 +149,26 @@
       "at": "2026-12-05T15:37:48.994Z",
       "type": "unfollowed",
       "login": "mohamedelmougy"
+    },
+    {
+      "at": "2026-12-08T18:25:45.302Z",
+      "type": "unfollowed",
+      "login": "aza-ali"
+    },
+    {
+      "at": "2026-12-08T18:25:45.302Z",
+      "type": "followed",
+      "login": "Aneesh495"
+    },
+    {
+      "at": "2026-12-08T18:25:45.302Z",
+      "type": "followed",
+      "login": "tester4school"
+    },
+    {
+      "at": "2026-12-08T18:25:45.302Z",
+      "type": "followed",
+      "login": "viames"
     }
   ]
 }
