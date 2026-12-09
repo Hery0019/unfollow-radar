@@ -1,6 +1,6 @@
 {
   "user": "Hery0019",
-  "updatedAt": "2026-12-08T18:25:45.302Z",
+  "updatedAt": "2026-12-09T20:58:14.743Z",
   "followers": [
     "adityalenova",
     "AhmadJeddi",
@@ -13,6 +13,7 @@
     "bahattinyunus",
     "chiissuu",
     "coffetobug",
+    "congtran18",
     "Coretech001",
     "datasifaw",
     "dbunt1tled",
@@ -51,17 +52,19 @@
     "rasidi3112",
     "RebecaRakotomalala",
     "s4ntrx",
-    "salikhussain71-code",
+    "SadeeshaJayaweera",
     "seehiong",
     "shahidazam2020-oss",
     "souraviously",
     "standardgalactic",
     "Suleimankaita",
     "sungeer",
+    "temptypo",
     "tester4school",
     "tomellis712",
     "ToubaDerakhshande",
     "viames",
+    "vitor1914",
     "webxos",
     "xcontcom",
     "xynorash",
@@ -124,7 +127,6 @@
     "rasidi3112",
     "RebecaRakotomalala",
     "s4ntrx",
-    "salikhussain71-code",
     "SarobidyyRAKOTOARISOA",
     "seehiong",
     "shahidazam2020-oss",
@@ -169,6 +171,31 @@
       "at": "2026-12-08T18:25:45.302Z",
       "type": "followed",
       "login": "viames"
+    },
+    {
+      "at": "2026-12-09T20:58:14.743Z",
+      "type": "unfollowed",
+      "login": "salikhussain71-code"
+    },
+    {
+      "at": "2026-12-09T20:58:14.743Z",
+      "type": "followed",
+      "login": "congtran18"
+    },
+    {
+      "at": "2026-12-09T20:58:14.743Z",
+      "type": "followed",
+      "login": "SadeeshaJayaweera"
+    },
+    {
+      "at": "2026-12-09T20:58:14.743Z",
+      "type": "followed",
+      "login": "temptypo"
+    },
+    {
+      "at": "2026-12-09T20:58:14.743Z",
+      "type": "followed",
+      "login": "vitor1914"
     }
   ]
 }
