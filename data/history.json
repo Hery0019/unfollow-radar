@@ -1,6 +1,6 @@
 {
   "user": "Hery0019",
-  "updatedAt": "2026-12-09T20:58:14.743Z",
+  "updatedAt": "2026-12-10T22:43:53.779Z",
   "followers": [
     "adityalenova",
     "AhmadJeddi",
@@ -11,6 +11,7 @@
     "Aneesh495",
     "Armin-parsa",
     "bahattinyunus",
+    "bmxv",
     "chiissuu",
     "coffetobug",
     "congtran18",
@@ -196,6 +197,11 @@
       "at": "2026-12-09T20:58:14.743Z",
       "type": "followed",
       "login": "vitor1914"
+    },
+    {
+      "at": "2026-12-10T22:43:53.779Z",
+      "type": "followed",
+      "login": "bmxv"
     }
   ]
 }
