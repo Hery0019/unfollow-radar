@@ -1,6 +1,6 @@
 {
   "user": "Hery0019",
-  "updatedAt": "2026-12-10T22:43:53.779Z",
+  "updatedAt": "2026-12-11T23:30:30.047Z",
   "followers": [
     "adityalenova",
     "AhmadJeddi",
@@ -14,7 +14,6 @@
     "bmxv",
     "chiissuu",
     "coffetobug",
-    "congtran18",
     "Coretech001",
     "datasifaw",
     "dbunt1tled",
@@ -53,7 +52,6 @@
     "rasidi3112",
     "RebecaRakotomalala",
     "s4ntrx",
-    "SadeeshaJayaweera",
     "seehiong",
     "shahidazam2020-oss",
     "souraviously",
@@ -202,6 +200,16 @@
       "at": "2026-12-10T22:43:53.779Z",
       "type": "followed",
       "login": "bmxv"
+    },
+    {
+      "at": "2026-12-11T23:30:30.047Z",
+      "type": "unfollowed",
+      "login": "congtran18"
+    },
+    {
+      "at": "2026-12-11T23:30:30.047Z",
+      "type": "unfollowed",
+      "login": "SadeeshaJayaweera"
     }
   ]
 }
