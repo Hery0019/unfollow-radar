@@ -1,6 +1,6 @@
 {
   "user": "Hery0019",
-  "updatedAt": "2026-12-12T22:11:01.002Z",
+  "updatedAt": "2026-12-13T21:35:48.923Z",
   "followers": [
     "adityalenova",
     "AhmadJeddi",
@@ -62,7 +62,6 @@
     "tester4school",
     "tomellis712",
     "ToubaDerakhshande",
-    "viames",
     "vitor1914",
     "webxos",
     "xcontcom",
@@ -210,6 +209,11 @@
       "at": "2026-12-11T23:30:30.047Z",
       "type": "unfollowed",
       "login": "SadeeshaJayaweera"
+    },
+    {
+      "at": "2026-12-13T21:35:48.923Z",
+      "type": "unfollowed",
+      "login": "viames"
     }
   ]
 }
