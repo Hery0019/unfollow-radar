@@ -1,12 +1,13 @@
 {
   "user": "Hery0019",
-  "updatedAt": "2026-12-13T21:35:48.923Z",
+  "updatedAt": "2026-12-15T01:42:43.862Z",
   "followers": [
     "adityalenova",
     "AhmadJeddi",
     "Ali-hey-0",
     "Alintsoa",
     "amwhoi",
+    "AndrewMcGregors",
     "Andriamiandry",
     "Aneesh495",
     "Armin-parsa",
@@ -52,6 +53,7 @@
     "rasidi3112",
     "RebecaRakotomalala",
     "s4ntrx",
+    "SadeeshaJayaweera",
     "seehiong",
     "shahidazam2020-oss",
     "souraviously",
@@ -214,6 +216,16 @@
       "at": "2026-12-13T21:35:48.923Z",
       "type": "unfollowed",
       "login": "viames"
+    },
+    {
+      "at": "2026-12-15T01:42:43.862Z",
+      "type": "followed",
+      "login": "AndrewMcGregors"
+    },
+    {
+      "at": "2026-12-15T01:42:43.862Z",
+      "type": "followed",
+      "login": "SadeeshaJayaweera"
     }
   ]
 }
