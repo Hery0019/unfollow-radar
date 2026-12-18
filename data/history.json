@@ -1,6 +1,6 @@
 {
   "user": "Hery0019",
-  "updatedAt": "2026-12-17T13:03:28.308Z",
+  "updatedAt": "2026-12-18T12:44:38.749Z",
   "followers": [
     "adityalenova",
     "AhmadJeddi",
@@ -9,7 +9,6 @@
     "amwhoi",
     "AndrewMcGregors",
     "Andriamiandry",
-    "Aneesh495",
     "Armin-parsa",
     "bahattinyunus",
     "bmxv",
@@ -81,9 +80,7 @@
     "amwhoi",
     "AndrewMcGregors",
     "Andriamiandry",
-    "Aneesh495",
     "Armin-parsa",
-    "aza-ali",
     "bahattinyunus",
     "bmxv",
     "chiissuu",
@@ -242,6 +239,11 @@
       "at": "2026-12-16T02:19:57.490Z",
       "type": "followed",
       "login": "exxf"
+    },
+    {
+      "at": "2026-12-18T12:44:38.749Z",
+      "type": "unfollowed",
+      "login": "Aneesh495"
     }
   ]
 }
