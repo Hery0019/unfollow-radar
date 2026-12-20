@@ -1,6 +1,6 @@
 {
   "user": "Hery0019",
-  "updatedAt": "2026-12-19T12:06:33.659Z",
+  "updatedAt": "2026-12-20T12:15:33.061Z",
   "followers": [
     "adityalenova",
     "AhmadJeddi",
@@ -50,7 +50,6 @@
     "qafariamirhossein",
     "rafaelbmateus",
     "rahuloraj",
-    "rasidi3112",
     "RebecaRakotomalala",
     "s4ntrx",
     "seehiong",
@@ -244,6 +243,11 @@
       "at": "2026-12-18T12:44:38.749Z",
       "type": "unfollowed",
       "login": "Aneesh495"
+    },
+    {
+      "at": "2026-12-20T12:15:33.061Z",
+      "type": "unfollowed",
+      "login": "rasidi3112"
     }
   ]
 }
