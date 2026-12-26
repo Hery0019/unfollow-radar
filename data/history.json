@@ -1,6 +1,6 @@
 {
   "user": "Hery0019",
-  "updatedAt": "2026-12-25T13:46:04.460Z",
+  "updatedAt": "2026-12-26T13:01:56.434Z",
   "followers": [
     "adityalenova",
     "AhmadJeddi",
@@ -58,7 +58,6 @@
     "souraviously",
     "standardgalactic",
     "Suleimankaita",
-    "sungeer",
     "temptypo",
     "tester4school",
     "tomellis712",
@@ -96,6 +95,7 @@
     "FredApps",
     "gamemann",
     "goldenhouse777",
+    "grepped",
     "hamidohgaming-dotcom",
     "Hamidooh",
     "IARAKOTOARISON",
@@ -104,6 +104,7 @@
     "joharymanantena1-ux",
     "JohnMwendwa",
     "josejairobaltazargallegos29-a11y",
+    "kaankiziltug",
     "Kate-mwaura",
     "kenny516",
     "kredensir",
@@ -123,6 +124,7 @@
     "rafaelbmateus",
     "rahuloraj",
     "RebecaRakotomalala",
+    "RossWarner21",
     "s4ntrx",
     "seehiong",
     "shahidazam2020-oss",
@@ -249,6 +251,11 @@
       "at": "2026-12-24T13:52:29.809Z",
       "type": "followed",
       "login": "AnkitSaini491"
+    },
+    {
+      "at": "2026-12-26T13:01:56.434Z",
+      "type": "unfollowed",
+      "login": "sungeer"
     }
   ]
 }
