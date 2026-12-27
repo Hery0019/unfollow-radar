@@ -1,6 +1,6 @@
 {
   "user": "Hery0019",
-  "updatedAt": "2026-12-26T13:01:56.434Z",
+  "updatedAt": "2026-12-27T13:16:41.807Z",
   "followers": [
     "adityalenova",
     "AhmadJeddi",
@@ -28,6 +28,7 @@
     "hamidohgaming-dotcom",
     "Hamidooh",
     "hery-optimumsolutions",
+    "hesaridev",
     "IARAKOTOARISON",
     "IDouble",
     "jkdevcode",
@@ -43,7 +44,6 @@
     "md-abu-kayser",
     "mhhridoy7907",
     "MiladJoodi",
-    "mjhesari",
     "Mst-Farzana",
     "mwakidenis",
     "Nariman-Fallahi",
@@ -79,6 +79,7 @@
     "amwhoi",
     "AndrewMcGregors",
     "Andriamiandry",
+    "Anionex",
     "Armin-parsa",
     "bahattinyunus",
     "bmxv",
@@ -91,6 +92,7 @@
     "EimanTahir027",
     "engrshuvodas",
     "exxf",
+    "fabio-rovai",
     "fireman03151",
     "FredApps",
     "gamemann",
@@ -98,6 +100,7 @@
     "grepped",
     "hamidohgaming-dotcom",
     "Hamidooh",
+    "hesaridev",
     "IARAKOTOARISON",
     "IDouble",
     "jkdevcode",
@@ -115,7 +118,7 @@
     "md-abu-kayser",
     "mhhridoy7907",
     "MiladJoodi",
-    "mjhesari",
+    "monotophic",
     "Mst-Farzana",
     "mwakidenis",
     "Nariman-Fallahi",
@@ -256,6 +259,16 @@
       "at": "2026-12-26T13:01:56.434Z",
       "type": "unfollowed",
       "login": "sungeer"
+    },
+    {
+      "at": "2026-12-27T13:16:41.807Z",
+      "type": "unfollowed",
+      "login": "mjhesari"
+    },
+    {
+      "at": "2026-12-27T13:16:41.807Z",
+      "type": "followed",
+      "login": "hesaridev"
     }
   ]
 }
