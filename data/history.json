@@ -1,6 +1,6 @@
 {
   "user": "Hery0019",
-  "updatedAt": "2026-12-27T13:16:41.807Z",
+  "updatedAt": "2026-12-28T16:38:49.385Z",
   "followers": [
     "adityalenova",
     "AhmadJeddi",
@@ -9,7 +9,6 @@
     "amwhoi",
     "AndrewMcGregors",
     "Andriamiandry",
-    "AnkitSaini491",
     "Armin-parsa",
     "bahattinyunus",
     "bmxv",
@@ -41,6 +40,7 @@
     "kyshipit",
     "MahdiKordian",
     "Manthan-cpp",
+    "marvin0361",
     "md-abu-kayser",
     "mhhridoy7907",
     "MiladJoodi",
@@ -91,8 +91,10 @@
     "devius",
     "EimanTahir027",
     "engrshuvodas",
+    "Eriq606",
     "exxf",
     "fabio-rovai",
+    "facebookresearch",
     "fireman03151",
     "FredApps",
     "gamemann",
@@ -108,6 +110,7 @@
     "JohnMwendwa",
     "josejairobaltazargallegos29-a11y",
     "kaankiziltug",
+    "karpathy",
     "Kate-mwaura",
     "kenny516",
     "kredensir",
@@ -140,6 +143,7 @@
     "tomellis712",
     "torvalds",
     "ToubaDerakhshande",
+    "Visualize-ML",
     "vitor1914",
     "webxos",
     "xcontcom",
@@ -269,6 +273,16 @@
       "at": "2026-12-27T13:16:41.807Z",
       "type": "followed",
       "login": "hesaridev"
+    },
+    {
+      "at": "2026-12-28T16:38:49.385Z",
+      "type": "unfollowed",
+      "login": "AnkitSaini491"
+    },
+    {
+      "at": "2026-12-28T16:38:49.385Z",
+      "type": "followed",
+      "login": "marvin0361"
     }
   ]
 }
