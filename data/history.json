@@ -1,6 +1,6 @@
 {
   "user": "Hery0019",
-  "updatedAt": "2026-12-29T14:59:58.010Z",
+  "updatedAt": "2026-12-30T14:19:23.485Z",
   "followers": [
     "adityalenova",
     "AhmadJeddi",
@@ -11,6 +11,7 @@
     "Andriamiandry",
     "Armin-parsa",
     "bahattinyunus",
+    "BEPb",
     "bmxv",
     "chiissuu",
     "coffetobug",
@@ -47,6 +48,7 @@
     "Mst-Farzana",
     "mwakidenis",
     "Nariman-Fallahi",
+    "NHTanvir",
     "Parithosh-Varma",
     "qafariamirhossein",
     "rafaelbmateus",
@@ -98,6 +100,7 @@
     "fireman03151",
     "FredApps",
     "gamemann",
+    "geohot",
     "goldenhouse777",
     "grepped",
     "hamidohgaming-dotcom",
@@ -122,10 +125,12 @@
     "mhhridoy7907",
     "MiladJoodi",
     "monotophic",
+    "morluto",
     "Mst-Farzana",
     "mwakidenis",
     "Nariman-Fallahi",
     "OPTIMUM-SOLUMADA",
+    "python",
     "qafariamirhossein",
     "rafaelbmateus",
     "rahuloraj",
@@ -286,6 +291,16 @@
       "at": "2026-12-28T16:38:49.385Z",
       "type": "followed",
       "login": "marvin0361"
+    },
+    {
+      "at": "2026-12-30T14:19:23.485Z",
+      "type": "followed",
+      "login": "BEPb"
+    },
+    {
+      "at": "2026-12-30T14:19:23.485Z",
+      "type": "followed",
+      "login": "NHTanvir"
     }
   ]
 }
