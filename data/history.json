@@ -1,7 +1,8 @@
 {
   "user": "Hery0019",
-  "updatedAt": "2026-12-30T14:19:23.485Z",
+  "updatedAt": "2026-12-31T14:31:38.917Z",
   "followers": [
+    "A7mcdd",
     "adityalenova",
     "AhmadJeddi",
     "Ali-hey-0",
@@ -24,6 +25,7 @@
     "fireman03151",
     "gamemann",
     "gamingopgamingop",
+    "genZadelio",
     "goldenhouse777",
     "hamidohgaming-dotcom",
     "Hamidooh",
@@ -74,6 +76,7 @@
     "ZenyaDAR"
   ],
   "following": [
+    "abc2cb",
     "adityalenova",
     "AhmadJeddi",
     "Ali-hey-0",
@@ -84,6 +87,7 @@
     "Anionex",
     "Armin-parsa",
     "bahattinyunus",
+    "BEPb",
     "bmxv",
     "chiissuu",
     "coffetobug",
@@ -100,8 +104,10 @@
     "fireman03151",
     "FredApps",
     "gamemann",
+    "genZadelio",
     "geohot",
     "goldenhouse777",
+    "google",
     "grepped",
     "hamidohgaming-dotcom",
     "Hamidooh",
@@ -119,8 +125,10 @@
     "kredensir",
     "kyshipit",
     "ljkx",
+    "lllyasviel",
     "MahdiKordian",
     "Manthan-cpp",
+    "marvin0361",
     "md-abu-kayser",
     "mhhridoy7907",
     "MiladJoodi",
@@ -129,9 +137,12 @@
     "Mst-Farzana",
     "mwakidenis",
     "Nariman-Fallahi",
+    "NHTanvir",
     "OPTIMUM-SOLUMADA",
+    "Parithosh-Varma",
     "python",
     "qafariamirhossein",
+    "qvest-ssels",
     "rafaelbmateus",
     "rahuloraj",
     "RebecaRakotomalala",
@@ -145,7 +156,10 @@
     "storytold",
     "Suleimankaita",
     "sungeer",
+    "tanish2k09",
+    "taylorotwell",
     "temptypo",
+    "tester4school",
     "tomellis712",
     "torvalds",
     "ToubaDerakhshande",
@@ -301,6 +315,16 @@
       "at": "2026-12-30T14:19:23.485Z",
       "type": "followed",
       "login": "NHTanvir"
+    },
+    {
+      "at": "2026-12-31T14:31:38.917Z",
+      "type": "followed",
+      "login": "A7mcdd"
+    },
+    {
+      "at": "2026-12-31T14:31:38.917Z",
+      "type": "followed",
+      "login": "genZadelio"
     }
   ]
 }
