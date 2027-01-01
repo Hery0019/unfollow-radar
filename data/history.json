@@ -1,6 +1,6 @@
 {
   "user": "Hery0019",
-  "updatedAt": "2026-12-31T14:31:38.917Z",
+  "updatedAt": "2027-01-01T14:57:22.097Z",
   "followers": [
     "A7mcdd",
     "adityalenova",
@@ -23,6 +23,7 @@
     "engrshuvodas",
     "exxf",
     "fireman03151",
+    "francescaClementine",
     "gamemann",
     "gamingopgamingop",
     "genZadelio",
@@ -57,6 +58,8 @@
     "rahuloraj",
     "RebecaRakotomalala",
     "s4ntrx",
+    "salikhussain593-code",
+    "samsonmusyoka",
     "seehiong",
     "shahidazam2020-oss",
     "souraviously",
@@ -76,6 +79,7 @@
     "ZenyaDAR"
   ],
   "following": [
+    "A7mcdd",
     "abc2cb",
     "adityalenova",
     "AhmadJeddi",
@@ -87,6 +91,7 @@
     "Anionex",
     "Armin-parsa",
     "bahattinyunus",
+    "benmaster82",
     "BEPb",
     "bmxv",
     "chiissuu",
@@ -102,6 +107,7 @@
     "fabio-rovai",
     "facebookresearch",
     "fireman03151",
+    "francescaClementine",
     "FredApps",
     "gamemann",
     "genZadelio",
@@ -121,7 +127,9 @@
     "kaankiziltug",
     "karpathy",
     "Kate-mwaura",
+    "Kenneth-Javier",
     "kenny516",
+    "KingIcyCreamProjects",
     "kredensir",
     "kyshipit",
     "ljkx",
@@ -325,6 +333,21 @@
       "at": "2026-12-31T14:31:38.917Z",
       "type": "followed",
       "login": "genZadelio"
+    },
+    {
+      "at": "2027-01-01T14:57:22.097Z",
+      "type": "followed",
+      "login": "francescaClementine"
+    },
+    {
+      "at": "2027-01-01T14:57:22.097Z",
+      "type": "followed",
+      "login": "salikhussain593-code"
+    },
+    {
+      "at": "2027-01-01T14:57:22.097Z",
+      "type": "followed",
+      "login": "samsonmusyoka"
     }
   ]
 }
