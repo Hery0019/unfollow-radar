@@ -1,6 +1,6 @@
 {
   "user": "Hery0019",
-  "updatedAt": "2027-01-01T14:57:22.097Z",
+  "updatedAt": "2027-01-02T13:43:49.484Z",
   "followers": [
     "A7mcdd",
     "adityalenova",
@@ -19,6 +19,7 @@
     "Coretech001",
     "datasifaw",
     "dbunt1tled",
+    "Denis7Kom",
     "EimanTahir027",
     "engrshuvodas",
     "exxf",
@@ -40,14 +41,18 @@
     "josejairobaltazargallegos29-a11y",
     "Kate-mwaura",
     "kenny516",
+    "khanh779-9",
     "kredensir",
+    "Kwynto",
     "kyshipit",
     "MahdiKordian",
     "Manthan-cpp",
     "marvin0361",
     "md-abu-kayser",
     "mhhridoy7907",
+    "miarmely",
     "MiladJoodi",
+    "mohamedelmougy",
     "Mst-Farzana",
     "mwakidenis",
     "Nariman-Fallahi",
@@ -69,6 +74,7 @@
     "tester4school",
     "tomellis712",
     "ToubaDerakhshande",
+    "viames",
     "vitor1914",
     "webxos",
     "xcontcom",
@@ -140,6 +146,7 @@
     "md-abu-kayser",
     "mhhridoy7907",
     "MiladJoodi",
+    "mohamedelmougy",
     "monotophic",
     "morluto",
     "Mst-Farzana",
@@ -157,6 +164,9 @@
     "rmsff",
     "RossWarner21",
     "s4ntrx",
+    "salikhussain593-code",
+    "samsonmusyoka",
+    "SBaksa",
     "seehiong",
     "shahidazam2020-oss",
     "souraviously",
@@ -168,6 +178,7 @@
     "taylorotwell",
     "temptypo",
     "tester4school",
+    "tjbbjt",
     "tomellis712",
     "torvalds",
     "ToubaDerakhshande",
@@ -179,6 +190,7 @@
     "xcontcom",
     "xynorash",
     "Ydiboras04",
+    "yoriswind",
     "youssefbahakou-dev",
     "yunisuthn",
     "ZenyaDAR"
@@ -348,6 +360,36 @@
       "at": "2027-01-01T14:57:22.097Z",
       "type": "followed",
       "login": "samsonmusyoka"
+    },
+    {
+      "at": "2027-01-02T13:43:49.484Z",
+      "type": "followed",
+      "login": "Denis7Kom"
+    },
+    {
+      "at": "2027-01-02T13:43:49.484Z",
+      "type": "followed",
+      "login": "khanh779-9"
+    },
+    {
+      "at": "2027-01-02T13:43:49.484Z",
+      "type": "followed",
+      "login": "Kwynto"
+    },
+    {
+      "at": "2027-01-02T13:43:49.484Z",
+      "type": "followed",
+      "login": "miarmely"
+    },
+    {
+      "at": "2027-01-02T13:43:49.484Z",
+      "type": "followed",
+      "login": "mohamedelmougy"
+    },
+    {
+      "at": "2027-01-02T13:43:49.484Z",
+      "type": "followed",
+      "login": "viames"
     }
   ]
 }
